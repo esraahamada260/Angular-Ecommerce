@@ -1,0 +1,52 @@
+
+<div class="container">
+  <svg class="wave-divider" viewBox="0 0 1440 1024" preserveAspectRatio="none">
+    <path d="M550 0 C 1000 400, 400 700, 800 1024 L 1440 1024 L 1440 0 Z"/>
+  </svg>
+
+  <div class="form">
+<!-- ------------------------------------------------ -->
+    <div class="left">
+      <div class="logo">
+        <img src="websit-icon.png" alt="Fobish Cosmatics Logo" />
+        <p class="brand">Fobish</p>
+      </div>
+
+      <p class="desc">Welcome back! Log in to access your account <br>and continue your journey.</p>
+      <p class="or">Or</p>
+      <p class="desc">New here? Create your account now.</p>
+
+      <button class="signup-btn" routerLink="/register">Sign UP</button>
+
+      <img class="makeup" src="/makeup.png" alt="">
+    </div>
+<!-- ------------------------------------------------ -->
+
+
+    <div class="right">
+      <h2>Log In</h2>
+
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+          <input type="text" placeholder="Email" formControlName="email">
+        <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched" class="error-text">
+        <span *ngIf="loginForm.get('email')?.hasError('required')">Email is required</span>
+        <span *ngIf="loginForm.get('email')?.hasError('email')">Enter a valid email</span>
+      </div>
+      </div>
+        <div class="form-group">
+          <input type="password" placeholder="Password" formControlName="password">
+          <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="error-text">
+            <span *ngIf="loginForm.get('password')?.hasError('required')">Password is required</span>
+            <span *ngIf="loginForm.get('password')?.hasError('minlength')">Min 8 characters</span>
+          </div>
+        </div>
+        <button type="submit" class="login-btn" [disabled]="loginForm.invalid">Log In</button>
+        <div *ngIf="errorMessage" class="server-error">
+      {{ errorMessage }}
+    </div>
+      </form>
+    </div>
+
+  </div>
+</div>

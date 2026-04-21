@@ -1,0 +1,72 @@
+/* FOOTER */
+.footer {
+  background: #f6f6f6;
+}
+
+/* CONTENT */
+.footer-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo p {
+  font-size: 45px;
+  font-weight: bold;
+  color: #182306;
+  font-family:  "Italianno", cursive;
+}
+
+/* DESCRIPTION */
+.description {
+  text-align: center;
+  width: 70%;
+}
+
+/* SOCIAL ICONS */
+.social {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.social img {
+  width: 30px;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.btn-top {
+  border-radius: 999px;
+  border: 1px solid #182306;
+  padding: 8px;
+  color: #182306;
+  text-transform: capitalize;
+  width: 160px;
+  cursor: pointer;
+  background: transparent;
+}
+
+.btn-top:active {
+  transform: scale(0.95);
+}
+
+/* COPYRIGHT */
+.copyright {
+  padding: 8px;
+  background: #182306;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+

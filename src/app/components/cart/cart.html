@@ -1,0 +1,40 @@
+<div class="cart-container">
+  <h1 class="cart-title">My Cart</h1>
+
+  <div *ngIf="cartItems.length > 0; else emptyCart">
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Product Name</th>
+          <th>Unit Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of cartItems">
+          <td>{{ item.name }}</td>
+          <td>${{ item.price }}</td>
+          <td>
+            <input type="number" [(ngModel)]="item.quantity" (change)="onQuantityChange(item)" class="qty-input" min="1">
+          </td>
+          <td>${{ item.price * item.quantity }}</td>
+          <td><button class="btn-remove" (click)="removeItem(item.id)">Remove</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+      <div class="total-price">Order Total: ${{ total }}</div>
+      <button class="btn-checkout">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <ng-template #emptyCart>
+    <div class="empty-state">
+      <p>Your cart is empty. Time to go shopping!</p>
+      <a routerLink="/products" class="btn-browse">Browse Products</a>
+    </div>
+  </ng-template>
+</div>

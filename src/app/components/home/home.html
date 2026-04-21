@@ -1,0 +1,135 @@
+<main>
+
+  <div class="hero">
+    <img src="/HeroSectionImg.png" alt="Hero Image" class="hero-img">
+
+    <div class="hero-content">
+      <p class="hero-title">
+        Pure ingredients from<br>
+        nature in <span>Fobish</span>
+      </p>
+
+      <p class="hero-text">
+        Discover the secret to youthful, radiant skin with our all-natural<br>
+        wrinkle removing creams.
+      </p>
+
+      <button class="hero-btn" routerLink="/products">Shop Now</button>
+    </div>
+  </div>
+
+  <div class="info">
+    <div class="info-card">
+      <img src="/growth.png">
+      <p class="info-title">Natural Ingredients</p>
+      <p class="info-text">Prepared with the finest natural ingredients for gentle results.</p>
+    </div>
+
+    <div class="info-card">
+      <img src="/oil-free.png">
+      <p class="info-title">Fragrance Free</p>
+      <p class="info-text">Enjoy a pleasant experience without any overpowering scents.</p>
+    </div>
+
+    <div class="info-card">
+      <img src="/allergy.png">
+      <p class="info-title">Allergy Tested</p>
+      <p class="info-text">Specially formulated for sensitive skin, ensuring safety and comfort.</p>
+    </div>
+
+    <div class="info-card">
+      <img src="/Prounafree.png">
+      <p class="info-title">Paraben Free</p>
+      <p class="info-text">Free from harmful parabens to keep your skin safe and healthy.</p>
+    </div>
+  </div>
+
+  <div class="products">
+
+    <div class="product-img">
+      <img src="/serumCream.png">
+    </div>
+
+    <div class="product-center">
+      <div>
+        <p class="small">The best</p>
+        <p class="big">Worldwide Fobish<br>Collection</p>
+      </div>
+
+      <img src="/openCream.png">
+    </div>
+
+    <div class="product-side">
+      <img src="/CloseCream.png">
+      <img src="/Creamgreen.png">
+    </div>
+
+  </div>
+
+  <div class="scrollx">
+
+    <div class="scroll-title">
+      Latest Worthwhile Collections
+    </div>
+
+    <div class="scroll-container">
+
+      
+
+        <div class="product-card" *ngFor="let product of filteredProducts" [routerLink]="['/products', product.id]" style="cursor: pointer;">
+    
+    <div class="image-container">
+      <img [src]="product.image" [alt]="product.name">
+      <span class="category-badge">{{product.category}}</span>
+    </div>
+    
+    <div class="product-info">
+      <div class="con-title">
+        <div class="title-rating">
+      <h3 class="product-name">{{product.name}}</h3>
+      <p class="rating">⭐ {{product.rating}}</p>
+      </div>
+      <p class="discription">{{product.discription}}</p>
+      </div>
+
+      <div class="price-button">
+      <p class="product-price">${{product.price}}</p>
+      <button class="add-btn">Add to Cart</button>
+      </div>
+
+    </div>
+
+  </div>
+
+    </div>
+  </div>
+
+  <div class="hair-section">
+    <img src="/model.png" class="model-img">
+
+    <div class="hair-text">
+      <p class="hair-title">
+        Deeply Nourishing Hair Serum<br>
+        For Glowing & Healthy Hair
+      </p>
+
+      <p class="hair-desc">
+        Give your hair the care it deserves with our deeply nourishing serum...
+      </p>
+
+      <div class="hair-features">
+        <div>
+          <p>100% Organic</p>
+          <p>Strong-Smooth</p>
+        </div>
+
+        <div>
+          <p>Paraben-Free</p>
+          <p>Sulfate-Free</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>

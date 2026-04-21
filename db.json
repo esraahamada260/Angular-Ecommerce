@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Ahmed",
+      "email": "ahmed@shopzone.com",
+      "password": "12345678",
+      "role": "user",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801910/480b4a3c12b74553cdd5c0446e9be3cf_gb2ju2.jpg"
+    },
+    {
+      "id": "2",
+      "fullName": "Sara",
+      "email": "sara@shopzone.com",
+      "password": "abcdefgh",
+      "role": "admin",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801910/f7d4f05f949de9922e1fcb44bbc929d7_nkdc4b.jpg"
+    },
+    {
+      "fullName": "Menna",
+      "email": "mennaantar46@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "S2hpQENDm14",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801910/652968163053b790fc4773702f007beb_yvwcwv.jpg"
+    },
+    {
+      "fullName": "Menna",
+      "email": "mennaantar46@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "3vUJLBmGKGI",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801909/9987e70357be73abff33619edfc6b89e_f9xs51.jpg"
+    },
+    {
+      "fullName": "Mariam",
+      "email": "mariamantar46@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "4pXq4A7Ls4g",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801909/76252114739a149d70c1ffc0babb434f_h77igr.jpg"
+    },
+    {
+      "fullName": "esraa hamada",
+      "email": "esraa@gmail.com",
+      "password": "123456789",
+      "role": "user",
+      "id": "AW5yTG-Udr4",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801909/76252114739a149d70c1ffc0babb434f_h77igr.jpg"
+    },
+    {
+      "fullName": "Fatma Abdo",
+      "email": "fatma@gmail.com",
+      "password": "123456789",
+      "role": "user",
+      "id": "ccAR1v0jd04",
+      "imgUrl": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776801909/5a281d9a903554feb505b4b12dadbe26_h2wxux.jpg"
+    },
+    {
+      "fullName": "Esraa H",
+      "email": "esraah@gmail.com",
+      "password": "123456789",
+      "role": "user",
+      "id": "6IW4xVVPWj0"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Hand Cream",
+      "price": 340,
+      "category": "Body Care",
+      "stock": 5,
+      "rating": 4.8,
+      "discription": "Deeply moisturizing hand cream that nourishes dry skin and keeps hands soft and smooth all day.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800478/Creamgreen_umxa0c.png"
+    },
+    {
+      "id": "2",
+      "name": "Face Mosturizer Cream",
+      "price": 500,
+      "category": "Face Care",
+      "stock": 0,
+      "rating": 4.5,
+      "discription": "Lightweight facial moisturizer that hydrates the skin, improves texture, and gives a healthy glow.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800481/BCream_gin8rw.png"
+    },
+    {
+      "id": "3",
+      "name": "Hair Mask",
+      "price": 450,
+      "category": "Hair Care",
+      "stock": 20,
+      "rating": 4.2,
+      "discription": "Nourishing hair mask that repairs damaged hair, reduces frizz, and restores natural shine.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800475/openCream_vytcvn.png"
+    },
+    {
+      "id": "4",
+      "name": "Gold Body Lotion",
+      "price": 160,
+      "category": "Body Care",
+      "stock": 10,
+      "rating": 4.6,
+      "discription": "Luxury body lotion enriched with gold extracts to deeply hydrate and brighten the skin.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800470/modelgold_fadvfe.png"
+    },
+    {
+      "id": "5",
+      "name": "Face, Serum And Lotion",
+      "price": 200,
+      "category": "New",
+      "stock": 3,
+      "rating": 4,
+      "discription": "Complete skincare set including serum and lotion to hydrate, repair, and refresh the skin.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800805/HeroSectionImg22_eldqsb.png"
+    },
+    {
+      "id": "6",
+      "name": "Hair Cream Mosturizer",
+      "price": 600,
+      "category": "Hair Care",
+      "stock": 15,
+      "rating": 4.3,
+      "discription": "Daily hair moisturizer cream that keeps hair soft, manageable, and deeply hydrated.",
+      "image": "https://res.cloudinary.com/dnaoq1kti/image/upload/v1776800471/product_qdkgrj.png"
+    }
+  ],
+  "orders": [],
+  "cart": [
+    {
+      "id": "1",
+      "name": "Hand Cream",
+      "price": 340,
+      "quantity": 2,
+      "userId": "1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

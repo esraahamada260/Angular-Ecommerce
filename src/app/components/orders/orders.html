@@ -1,0 +1,33 @@
+<div class="orders-container">
+  <h1 class="page-title">My Orders</h1>
+
+  <div *ngIf="orders.length > 0; else noOrders">
+    <div class="order-card" *ngFor="let order of orders">
+      <div class="order-header" (click)="toggleOrder(order)">
+        <div class="info">
+          <span class="order-id">Order #{{order.id}}</span>
+          <span class="order-date">{{order.date | date}}</span>
+        </div>
+        
+        <div class="status-total">
+          <span [class]="'badge ' + order.status">{{order.status}}</span>
+          <span class="order-total">Total: ${{order.total}}</span>
+        </div>
+      </div>
+
+      <div class="order-details" *ngIf="order.isExpanded">
+        <div class="item" *ngFor="let item of order.items">
+          <span>{{item.name}} (x{{item.quantity}})</span>
+          <span>${{item.price * item.quantity}}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #noOrders>
+    <div class="empty-orders">
+      <p>No orders yet!</p>
+      <a routerLink="/products" class="btn-browse">Start Shopping</a>
+    </div>
+  </ng-template>
+</div>

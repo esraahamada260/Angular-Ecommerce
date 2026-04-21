@@ -1,0 +1,39 @@
+<div class="container" *ngIf="product"> </div>
+<div class="container" *ngIf="product">
+  <div class="detail-card">
+    <div class="image-box">
+      <img [src]="product.image" [alt]="product.name">
+      <span class="stock-badge out" *ngIf="product.stock === 0">Out of Stock</span>
+    </div>
+
+    <div class="info-box">
+      <h1>{{product.name}}</h1>
+      <p class="description">{{product.discription}}</p>
+      <div class="rating">⭐ {{product.rating}} | <span class="stock-count">Stock: {{product.stock}}</span></div>
+      
+
+      <div class="action-section">
+        <label>Quantity:</label>
+        <input type="number" [(ngModel)]="quantity" 
+               [min]="1" [max]="product.stock" 
+               [disabled]="product.stock === 0">
+        
+        <p class="error" *ngIf="quantity < 1 || quantity > product.stock">
+          Quantity must be between 1 and {{product.stock}}
+        </p>
+
+
+        <div class="price-add">
+          <p class="price">${{product.price}}</p>
+          <button class="add-btn" 
+                  [disabled]="product.stock === 0 || quantity < 1 || quantity > product.stock"
+                  (click)="addToCart()">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="success-alert" *ngIf="successMsg">{{successMsg}}</div>
+    </div>
+  </div>
+</div>

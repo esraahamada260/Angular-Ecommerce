@@ -1,0 +1,47 @@
+<div class="page-container">
+  <h1 class="page-title">Fobish Products</h1>
+
+  <div class="filters-section">
+    <div class="filter-group">
+      <label>Category</label>
+      <select [(ngModel)]="selectedCategory" (change)="applyFilters()">
+        <option *ngFor="let cat of categories" [value]="cat">{{cat}}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="products-grid" *ngIf="filteredProducts.length > 0; else noProducts">
+  
+  <div class="product-card" *ngFor="let product of filteredProducts" [routerLink]="['/products', product.id]" style="cursor: pointer;">
+    
+    <div class="image-container">
+      <img [src]="product.image" [alt]="product.name">
+      <span class="category-badge">{{product.category}}</span>
+    </div>
+    
+    <div class="product-info">
+      <div class="con-title">
+        <div class="title-rating">
+      <h3 class="product-name">{{product.name}}</h3>
+      <p class="rating">⭐ {{product.rating}}</p>
+      </div>
+      <p class="discription">{{product.discription}}</p>
+      </div>
+
+      <div class="price-button">
+      <p class="product-price">${{product.price}}</p>
+      <button class="add-btn">Add to Cart</button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+  <ng-template #noProducts>
+    <div class="empty-state">
+      <p>No products found matching your filters.</p>
+      <button (click)="resetFilters()">Clear Filters</button>
+    </div>
+  </ng-template>
+</div>

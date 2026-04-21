@@ -1,0 +1,60 @@
+<div *ngIf="isLoggedIn">
+<div class="top-bar">
+  <div class="marquee">
+    <p>Buy one, get the second for 99% off – Glow more for less with Fobish!</p>
+    <p>Buy one, get the second for 99% off – Glow more for less with Fobish!</p>
+    <p>Buy one, get the second for 99% off – Glow more for less with Fobish!</p>
+  </div>
+</div>
+
+<nav class="navbar">
+
+  <!-- MENU (mobile) -->
+  <div class="menu-down">
+    <div class="click" (click)="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul [class.active]="isMenuOpen" class="menu">
+      <li><a routerLink="/home">Home</a></li>
+      <li><a href="#">Catalog</a></li>
+      <li><a routerLink="/products">Shop</a></li>
+      <li><a routerLink="/orders">Orders</a></li>
+    </ul>
+  </div>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="websit-icon.png" />
+    <p>Fobish</p>
+  </div>
+
+  <!-- NAV LINKS -->
+  <div class="nav-links">
+    <ul>
+      <li><a routerLink="/home">Home</a></li>
+      <li><a href="#">Catalog</a></li>
+      <li><a routerLink="/products">Shop</a></li>
+      <li><a routerLink="/orders">Orders</a></li>
+    </ul>
+  </div>
+
+  <!-- ICONS -->
+  <div class="icons">
+    <div class="icon profile" routerLink="/profile">{{ userName }} <img [src]="userImg" alt="Profile">
+    </div>
+    <div class="icon cart" routerLink="/cart"><img src="/online-shopping.png" alt="Cart">
+      <span *ngIf="cartCount > 0" class="badge">
+        {{ cartCount }}
+      </span>
+    </div>
+
+    <div class="icon">
+      <button (click)="logout()">Logout</button>
+    </div>
+  </div>
+
+</nav>
+</div>
